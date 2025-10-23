@@ -1,0 +1,12 @@
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\bin\Debug\Parcial1.exe.config
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\bin\Debug\Parcial1.exe
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\bin\Debug\Parcial1.pdb
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.csproj.AssemblyReference.cache
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.Form1.resources
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.Properties.Resources.resources
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.csproj.GenerateResource.cache
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.csproj.CoreCompileInputs.cache
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.exe
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.pdb
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.Properties.Imagenes.resources
+C:\Users\Allisson\OneDrive\Documentos\Software IV\Parcial1\Parcial1\obj\Debug\Parcial1.Preview.resources
